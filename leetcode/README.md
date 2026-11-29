@@ -110,6 +110,7 @@ See [attempt conventions](../docs/attempt-records.md) for recording retries.
 ## Stack
 
 - [394. Decode String](questions/stack/0394-decode-string/)
+- [735. Asteroid Collision](questions/stack/0735-asteroid-collision/)
 
 ## Topological Sort
 

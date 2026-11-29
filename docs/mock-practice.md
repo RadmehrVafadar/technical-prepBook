@@ -19,6 +19,9 @@ In the Union of Ranges interview, the baseline query used the agreed endpoint ru
 
 ### Between mocks
 
+Use [Asteroid Collision](../leetcode/questions/stack/0735-asteroid-collision/) as the next eligible spaced-repetition retry from a blank file, as requested after the AI-assisted attempt.
+Check the latest attempt record for the earliest retry time.
+
 For the next mock, use [416. Partition Equal Subset Sum](../leetcode/questions/dynamic-programming/0416-partition-equal-subset-sum/), explicitly requested after the November 10 unfinished retry.
 This user-selected retry takes priority over automatic question selection and the deferred Minimum Height Trees retry.
 
