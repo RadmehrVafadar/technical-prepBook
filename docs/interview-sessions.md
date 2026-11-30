@@ -90,7 +90,8 @@ Score categories independently: 1 = major gaps/substantial guidance; 2 = partial
 Use **Not enough evidence** for unobserved categories and **provisional** for unfinished evaluations.
 Judge only this session's evidence, separating independent discoveries from prompted work and sound plans from working code; passing tests alone does not demonstrate mastery.
 Assess bounds, independent variables, approach tradeoffs, exact boundaries, expected edge-case outputs, implementation, and user-reported testing when observed.
-Check for a meaningful function name, parameters, required returns, and a class/method only when the interface requires one; record whether missing structure was completed independently or after a reminder.
+Grade the inputs, return value, and behavior agreed during the mock.
+Ignore LeetCode-specific method names, class wrappers, and instance parameters unless the mock explicitly requires them.
 Give minor syntax, formatting, and indentation slips little weight when intended logic is clear; distinguish them briefly from algorithmic defects and do not require execution for a positive assessment.
 Do not ask transfer questions after evaluation unless requested; provide a portable progress summary on request.
 

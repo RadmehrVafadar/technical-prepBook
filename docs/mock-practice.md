@@ -19,11 +19,11 @@ In the Union of Ranges interview, the baseline query used the agreed endpoint ru
 
 ### Between mocks
 
-Use [Asteroid Collision](../leetcode/questions/stack/0735-asteroid-collision/) as the next eligible spaced-repetition retry from a blank file, as requested after the AI-assisted attempt.
-Check the latest attempt record for the earliest retry time.
-
-For the next mock, use [416. Partition Equal Subset Sum](../leetcode/questions/dynamic-programming/0416-partition-equal-subset-sum/), explicitly requested after the November 10 unfinished retry.
-This user-selected retry takes priority over automatic question selection and the deferred Minimum Height Trees retry.
+Aim for a 50/50 mix across mocks between problems the user has never seen and eligible retries of problems they did not pass.
+Check the tracker and saved attempts for prior exposure, even when the tracker says Not Started.
+Honor the user's report of prior exposure or success when the saved evidence is incomplete or disagrees.
+Keep the selected title and source private when introducing or replacing a mock problem.
+Treat Implement Trie (Prefix Tree) and Binary Tree Right Side View as passed based on the user's report.
 
 Review the latest feedback and keep one primary focus for the next attempt.
 For the next full mock, the primary focus is completing and tracing a callable baseline before the follow-up.

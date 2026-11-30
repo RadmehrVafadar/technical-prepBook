@@ -57,6 +57,7 @@ See [attempt conventions](../docs/attempt-records.md) for recording retries.
 ## Greedy
 
 - [435. Non-overlapping Intervals](questions/greedy/0435-non-overlapping-intervals/)
+- [670. Maximum Swap](questions/greedy/0670-maximum-swap/)
 - [Maximum value from unit-weight items](questions/greedy/maximum-value-unit-weight-items/)
 
 - [45. Jump Game II](questions/greedy/0045-jump-game-ii/)
