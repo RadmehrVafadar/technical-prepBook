@@ -19,10 +19,15 @@ In the Union of Ranges interview, the baseline query used the agreed endpoint ru
 
 ### Between mocks
 
+Read the [tracker](#key-files) when selecting a new question.
+Use `LC #` to identify each problem, and use schedule, task type, status, result, confidence, and notes as evidence.
+Repeated rows may be planned retries, so count distinct problems by `LC #` and prefer the latest completed attempt over an older review flag.
+Keep tool output limited to selection-relevant rows and fields.
+Edit the workbook only when the user requests an update.
+
 Aim for a 50/50 mix across mocks between problems the user has never seen and eligible retries of problems they did not pass.
 Check the tracker and saved attempts for prior exposure, even when the tracker says Not Started.
 Honor the user's report of prior exposure or success when the saved evidence is incomplete or disagrees.
-Keep the selected title and source private when introducing or replacing a mock problem.
 Treat Implement Trie (Prefix Tree) and Binary Tree Right Side View as passed based on the user's report.
 
 Review the latest feedback and keep one primary focus for the next attempt.
@@ -39,20 +44,17 @@ For new mocks, wait at least 24 hours after the most recent known attempt, solve
 When the user asks to defer a retry, record its earliest eligible time in the session summary and prioritize it in a later eligible mock.
 After a clean retry, use an unfamiliar problem with a small state transition and meaningful boundary behavior to check whether the skill transfers.
 Practice both open representation choices and fixed interfaces, with the same completion and verification criteria for both.
-Keep problem identity, technique, constraints, and diagnostic examples private until the normal interview process reveals them.
-Privately check that numerical bounds, example states, and fixed counts are mutually consistent before presenting the task.
+Follow [Interview startup](interview-sessions.md#interview-startup) when introducing or replacing a mock problem.
 
 ### During a full mock
 
-Keep the opening minimal and let the candidate drive the interview.
+Use [Interviewer follow-ups](interview-sessions.md#interviewer-follow-ups) to pace the mock.
 Observe whether clarification resolves decisions or keeps reopening choices the candidate owns.
 When a choice is deliberately open, let the candidate make and justify it without repeatedly seeking approval.
 Let the candidate choose their representation, settle a concise input/output contract, and begin a complete implementation.
 Observe whether planning detail goes into the core operation or is concentrated on routine validation and naming.
 Do not supply a checklist, missing branches, invariant, test cases, or algorithm as unsolicited coaching.
 When a material error appears, use the focused intervention rules in [Interview sessions](interview-sessions.md#during-the-interview) and record any assistance.
-If planning circles without implementation, ask the candidate to implement their current approach.
-Preserve productive thinking silence; do not treat filler or a pause alone as a reason to intervene.
 
 ### At review
 
@@ -83,6 +85,7 @@ The user continues to manage timing.
 
 ## Key files
 
+- `C:/Users/radme/Downloads/coding_readiness_roadmap.xlsm`, sheet `Coding Readiness Roadmap` - current tracker, even when called a CSV.
 - [Union of Ranges attempt](../leetcode/questions/intervals/union-of-ranges/union-of-ranges-v1.md) - evidence about tracing connected public methods and finishing the baseline before optimizing.
 - [Valid grid configurations attempt](../leetcode/questions/backtracking/valid-grid-configurations/valid-grid-configurations-v1.md) - evidence about recursive returns, completing the baseline, and working through follow-ups.
 - [Minesweeper attempt](../leetcode/questions/graph-traversal/minesweeper-click-update/minesweeper-click-update-v1.md) - recording, submitted code, and review underlying this focus.

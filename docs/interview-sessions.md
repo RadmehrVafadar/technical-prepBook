@@ -15,7 +15,7 @@ Focused intervention catches material errors while keeping independent reasoning
 1. Load applicable instructions, this guide, and [Attempt records](attempt-records.md) once per interview; reuse loaded content unless changed or lost from context.
 2. Check for an active attempt in this chat and read its latest saved files.
    Continue it unless the user explicitly requests a new attempt; preserve user code.
-3. For a new attempt, read [Mock practice focus](mock-practice.md) and the current tracker under [Key files](#key-files), then shortlist suitable questions.
+3. For a new attempt, use [Mock practice focus](mock-practice.md#between-mocks) to read the tracker and shortlist suitable questions.
    Read only the latest relevant attempt records for those candidates; expand the search only when selection evidence is insufficient.
 4. Privately verify the selected problem's statement, examples, numerical bounds, required interface, and edge-case behavior from an authoritative source.
 5. Create the paired working file and record using [Attempt records](attempt-records.md).
@@ -98,12 +98,6 @@ Do not ask transfer questions after evaluation unless requested; provide a porta
 ## Key files
 
 - `leetcode/questions/` - evidence for assessments and retries.
-- `C:/Users/radme/Downloads/coding_readiness_roadmap.xlsm`, sheet `Coding Readiness Roadmap` - current tracker, even when called a CSV.
-
-Read the workbook when selecting a new question, using `LC #` as identity and schedule, task type, status, result, confidence, and notes as evidence.
-Repeated rows may be planned retries; use the latest completed attempt rather than an older review flag and do not count rows as distinct problems.
-Keep tool output limited to selection-relevant rows and fields; avoid dumping the workbook or attempt archive into the chat.
-Leave the workbook unchanged unless the user requests an update.
 
 ## Related
 
