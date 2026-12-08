@@ -6,12 +6,12 @@ Stack: Python and Markdown; CSV question lists.
 ## Commands
 
 ```powershell
-git diff --check                 # Check patch whitespace before staging.
-git diff --cached --check        # Check staged patch whitespace.
+python -B tests/test_attempt_index.py  # Check that each problem folder is indexed once.
+git diff --check                       # Check patch whitespace before staging.
+git diff --cached --check              # Check staged patch whitespace.
 ```
 
-No application, build, linter, or automated test suite is configured.
-There is no single-test command; verify documentation links and preserve historical attempts when changing instructions.
+Verify relative links and heading anchors when editing Markdown.
 
 ## Repo map
 
@@ -20,6 +20,7 @@ leetcode/questions/      Attempts grouped by technique and problem.
 company-questions/       Company question lists.
 practice/                Standalone Python practice snippets.
 docs/                   Interview and attempt-record conventions.
+tests/                  Checks for the attempt index.
 ```
 
 ## Conventions

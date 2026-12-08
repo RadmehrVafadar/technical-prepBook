@@ -2,7 +2,7 @@
 
 Saved attempts are grouped by solving technique, then problem.
 Each problem folder contains versioned Python working files and matching Markdown session records.
-Open the highest numbered version for the latest attempt; earlier versions remain part of the history.
+Open the highest numbered version for the latest attempt.
 
 For a new interview, let the interviewer select the problem before browsing technique labels.
 See [attempt conventions](../docs/attempt-records.md) for recording retries.
@@ -53,16 +53,16 @@ See [attempt conventions](../docs/attempt-records.md) for recording retries.
 
 - [200. Number of Islands](questions/graph-traversal/0200-number-of-islands/)
 - [417. Pacific Atlantic Water Flow](questions/graph-traversal/0417-pacific-atlantic-water-flow/)
+- [1020. Number of Enclaves](questions/graph-traversal/1020-number-of-enclaves/)
 - [Minesweeper click update](questions/graph-traversal/minesweeper-click-update/)
 
 ## Greedy
 
+- [45. Jump Game II](questions/greedy/0045-jump-game-ii/)
+- [55. Jump Game](questions/greedy/0055-jump-game/)
 - [435. Non-overlapping Intervals](questions/greedy/0435-non-overlapping-intervals/)
 - [670. Maximum Swap](questions/greedy/0670-maximum-swap/)
 - [Maximum value from unit-weight items](questions/greedy/maximum-value-unit-weight-items/)
-
-- [45. Jump Game II](questions/greedy/0045-jump-game-ii/)
-- [55. Jump Game](questions/greedy/0055-jump-game/)
 
 ## Hash Map
 
@@ -133,6 +133,5 @@ See [attempt conventions](../docs/attempt-records.md) for recording retries.
 
 ## Uncategorized
 
-- [Interview 2026-11-05 17:22:40](questions/uncategorized/interview-20261105-172240/)
-- [Interview 2026-11-12 18:20:07](questions/uncategorized/interview-20261112-182007/)
-- [Interview 2026-11-25 18:07:44](questions/uncategorized/interview-20261125-180744/)
+- [Interview 2026-11-29 11:33:59](questions/uncategorized/interview-20261129-113359/) - switched prompts before proposing an approach.
+- [Interview 2026-11-30 17:36:38](questions/uncategorized/interview-20261130-173638/) - recognized the problem and switched before implementation.

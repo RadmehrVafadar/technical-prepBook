@@ -11,7 +11,8 @@ Personal coding-interview practice archive with versioned attempts, session note
 
 ## Quick start
 
-Open this repository in your coding agent and share a problem statement, screenshot, or code to begin an interview.
+Open this repository in your coding agent and say `start a mock` for an interviewer-selected problem.
+To practice a specific problem, share its statement, a screenshot, or your code.
 Browse the [attempt index](leetcode/README.md) for previous work by technique and problem.
 
 ## Repository layout
@@ -25,4 +26,5 @@ Saved code and session records are historical evidence, so unfinished exercises 
 ## Docs
 
 - [Interview sessions](docs/interview-sessions.md) - interaction and evaluation.
+- [Mock practice focus](docs/mock-practice.md) - how problems and retries are selected.
 - [Attempt records](docs/attempt-records.md) - saved work and retry conventions.
