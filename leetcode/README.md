@@ -135,3 +135,4 @@ See [attempt conventions](../docs/attempt-records.md) for recording retries.
 
 - [Interview 2026-11-29 11:33:59](questions/uncategorized/interview-20261129-113359/) - switched prompts before proposing an approach.
 - [Interview 2026-11-30 17:36:38](questions/uncategorized/interview-20261130-173638/) - recognized the problem and switched before implementation.
+- [Interview 2026-12-15 18:32:08](questions/uncategorized/interview-20261215-183208/)
