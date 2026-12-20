@@ -36,6 +36,7 @@ See [attempt conventions](../docs/attempt-records.md) for recording retries.
 - [146. LRU Cache](questions/data-structure-design/0146-lru-cache/)
 - [208. Implement Trie (Prefix Tree)](questions/data-structure-design/0208-implement-trie-prefix-tree/)
 - [380. Insert Delete GetRandom O(1)](questions/data-structure-design/0380-insert-delete-getrandom-o1/)
+- [933. Number of Recent Calls](questions/data-structure-design/0933-number-of-recent-calls/)
 - [981. Time Based Key-Value Store](questions/data-structure-design/0981-time-based-key-value-store/)
 - [1472. Design Browser History](questions/data-structure-design/1472-design-browser-history/)
 
