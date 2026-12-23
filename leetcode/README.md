@@ -38,6 +38,7 @@ See [attempt conventions](../docs/attempt-records.md) for recording retries.
 - [380. Insert Delete GetRandom O(1)](questions/data-structure-design/0380-insert-delete-getrandom-o1/)
 - [933. Number of Recent Calls](questions/data-structure-design/0933-number-of-recent-calls/)
 - [981. Time Based Key-Value Store](questions/data-structure-design/0981-time-based-key-value-store/)
+- [1352. Product of the Last K Numbers](questions/data-structure-design/1352-product-of-the-last-k-numbers/)
 - [1472. Design Browser History](questions/data-structure-design/1472-design-browser-history/)
 - [1396. Design Underground System](questions/data-structure-design/1396-design-underground-system/)
 - [1656. Design an Ordered Stream](questions/data-structure-design/1656-design-an-ordered-stream/)
