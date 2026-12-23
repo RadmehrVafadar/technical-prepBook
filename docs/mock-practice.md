@@ -19,6 +19,10 @@ In the Union of Ranges interview, the baseline query used the agreed endpoint ru
 
 ### Between mocks
 
+In a later mock, ask [LeetCode 204. Count Primes](https://leetcode.com/problems/count-primes/) to practice counting primes strictly below a given upper bound.
+Keep the pending Insert Interval retry ahead of it.
+As a follow-up, ask for the primes below the bound to be printed in increasing order.
+
 Read the [tracker](#key-files) when selecting a new question.
 Use `LC #` to identify each problem, and use schedule, task type, status, result, confidence, and notes as evidence.
 Repeated rows may be planned retries, so count distinct problems by `LC #` and prefer the latest completed attempt over an older review flag.
